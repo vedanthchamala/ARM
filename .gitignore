@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Arduino / PlatformIO build artifacts
+build/
+*.hex
+*.elf
+*.bin
+.pio/
+.vscode/
+
+# Editor cruft
+*.swp
+*~
+.idea/
+
+# Large media — keep photos and clips out of git history.
+# Put build photos in a cloud folder or GitHub Releases and link them from LOG.md.
+*.mov
+*.mp4
+*.HEIC
+*.heic
